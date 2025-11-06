@@ -8,7 +8,7 @@ This project was built with Angular v16. (**<-- Change this to your version!**)
 ## Setup and Run Instructions
 
 1.  Clone the repository:
-    `git clone `
+    `git clone https://github.com/geekysharma14/angular-practical-assignment.git`
 
 2.  Navigate to the project directory:
     `cd angular-practical-assignment`
