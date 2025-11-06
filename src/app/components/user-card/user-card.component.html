@@ -1,0 +1,18 @@
+<div
+  class="user-card"
+  *ngIf="user"
+  [style.background-color]="user.id % 2 === 0 ? '#f9f9f9' : '#ffffff'"
+>
+  <div class="card-header">
+    <h3>{{ user.name }}</h3>
+    <small>@{{ user.username }}</small>
+  </div>
+
+  <div class="card-body">
+    <p>{{ user.email }}</p>
+  </div>
+
+  <div class="card-footer">
+    <button (click)="onViewDetails()">View Details</button>
+  </div>
+</div>

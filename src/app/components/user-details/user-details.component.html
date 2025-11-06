@@ -1,0 +1,38 @@
+<div class="details-container">
+  <div class="details-header">
+    <h2>User Details</h2>
+    <button *ngIf="dialogRef" (click)="closeModal()" class="close-btn">
+      &times;
+    </button>
+  </div>
+
+  <div *ngIf="loading" class="state-indicator">Loading details...</div>
+
+  <div *ngIf="error" class="state-indicator error">
+    {{ error }}
+  </div>
+
+  <div *ngIf="user && !loading" class="details-body">
+    <div class="detail-item">
+      <span>Name:</span>
+      <strong>{{ user.name }}</strong>
+    </div>
+
+    <div class="detail-item">
+      <span>Username:</span>
+      <strong [class.is-bret]="user.username === 'Bret'">
+        {{ user.username }}
+      </strong>
+    </div>
+
+    <div class="detail-item">
+      <span>Email:</span>
+      <strong>{{ user.email }}</strong>
+    </div>
+
+    <div class="detail-item">
+      <span>Phone:</span>
+      <strong>{{ user.phone }}</strong>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<div class="list-container">
+  <div *ngIf="loading" class="state-indicator">Loading users...</div>
+
+  <div *ngIf="error" class="state-indicator error">
+    {{ error }}
+  </div>
+
+  <div *ngIf="!loading && !error" class="user-list">
+    <app-user-card
+      *ngFor="let user of users"
+      [user]="user"
+      (viewDetails)="openUserDetailsModal($event)"
+    >
+    </app-user-card>
+  </div>
+</div>

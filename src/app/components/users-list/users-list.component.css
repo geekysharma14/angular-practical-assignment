@@ -1,0 +1,21 @@
+.list-container {
+  padding: 20px;
+}
+
+.user-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.state-indicator {
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: center;
+  padding: 40px;
+}
+
+.error {
+  color: #d32f2f;
+}

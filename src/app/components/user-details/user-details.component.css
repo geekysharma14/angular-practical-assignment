@@ -1,0 +1,65 @@
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.details-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #888;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+.close-btn:hover {
+  color: #000;
+}
+
+.details-body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1em;
+}
+
+.detail-item span {
+  color: #666; /* Label color */
+}
+
+.detail-item strong {
+  color: #000; /* Value color */
+  text-align: right;
+}
+
+.state-indicator {
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: center;
+  padding: 40px;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+/*This is the style for our dynamic class */
+.is-bret {
+  color: #007bff;
+  font-weight: bold;
+}
